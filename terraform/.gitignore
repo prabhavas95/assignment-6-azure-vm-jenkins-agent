@@ -5,3 +5,4 @@
 crash.log
 *.pem
 assignment6_jenkins_agent
+terraform.tfvars
